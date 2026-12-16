@@ -1,0 +1,2194 @@
+[
+  {
+    "_id": {
+      "$oid": "65d000000000000000000001"
+    },
+    "name": "users:create",
+    "description": "Create new users",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000002"
+    },
+    "name": "users:read",
+    "description": "View users",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000003"
+    },
+    "name": "users:update",
+    "description": "Update users",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000004"
+    },
+    "name": "users:delete",
+    "description": "Delete users",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000005"
+    },
+    "name": "users:list",
+    "description": "List all users",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000006"
+    },
+    "name": "patients:create",
+    "description": "Create new patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000007"
+    },
+    "name": "patients:read",
+    "description": "View patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000008"
+    },
+    "name": "patients:update",
+    "description": "Update patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000009"
+    },
+    "name": "patients:delete",
+    "description": "Delete patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000a"
+    },
+    "name": "patients:search",
+    "description": "Search patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000b"
+    },
+    "name": "patients:list",
+    "description": "List all patients",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000c"
+    },
+    "name": "groups:create",
+    "description": "Create new groups",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000d"
+    },
+    "name": "groups:read",
+    "description": "View groups",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000e"
+    },
+    "name": "groups:update",
+    "description": "Update groups",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000000f"
+    },
+    "name": "groups:delete",
+    "description": "Delete groups",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000010"
+    },
+    "name": "groups:manage",
+    "description": "Manage groups",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000011"
+    },
+    "name": "permissions:create",
+    "description": "Create new permissions",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000012"
+    },
+    "name": "permissions:read",
+    "description": "View permissions",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000013"
+    },
+    "name": "permissions:update",
+    "description": "Update permissions",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000014"
+    },
+    "name": "permissions:delete",
+    "description": "Delete permissions",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000015"
+    },
+    "name": "permissions:assign",
+    "description": "Assign permissions",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000016"
+    },
+    "name": "logs:read",
+    "description": "View logs",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000017"
+    },
+    "name": "logs:delete",
+    "description": "Delete logs",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000018"
+    },
+    "name": "logs:export",
+    "description": "Export logs",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000019"
+    },
+    "name": "logs:filter",
+    "description": "Filter logs",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001a"
+    },
+    "name": "notifications:create",
+    "description": "Create new notifications",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001b"
+    },
+    "name": "notifications:read",
+    "description": "View notifications",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001c"
+    },
+    "name": "notifications:send",
+    "description": "Send notifications",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001d"
+    },
+    "name": "notifications:delete",
+    "description": "Delete notifications",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001e"
+    },
+    "name": "dashboard:read",
+    "description": "View dashboard",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000001f"
+    },
+    "name": "dashboard:export",
+    "description": "Export dashboard",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000020"
+    },
+    "name": "dashboard:analytics",
+    "description": "View analytics dashboard",
+    "category": "General",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000021"
+    },
+    "name": "doctors:create",
+    "description": "Create new doctors",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000022"
+    },
+    "name": "doctors:read",
+    "description": "View doctors",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000023"
+    },
+    "name": "doctors:update",
+    "description": "Update doctors",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000024"
+    },
+    "name": "doctors:delete",
+    "description": "Delete doctors",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000025"
+    },
+    "name": "doctors:approve",
+    "description": "Approve doctors",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000026"
+    },
+    "name": "appointments:create",
+    "description": "Create new appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000027"
+    },
+    "name": "appointments:read",
+    "description": "View appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000028"
+    },
+    "name": "appointments:update",
+    "description": "Update appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000029"
+    },
+    "name": "appointments:delete",
+    "description": "Delete appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002a"
+    },
+    "name": "appointments:cancel",
+    "description": "Cancel appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002b"
+    },
+    "name": "appointments:approve",
+    "description": "Approve appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002c"
+    },
+    "name": "appointments:complete",
+    "description": "Complete appointments",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002d"
+    },
+    "name": "medicines:create",
+    "description": "Create new medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002e"
+    },
+    "name": "medicines:read",
+    "description": "View medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000002f"
+    },
+    "name": "medicines:update",
+    "description": "Update medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000030"
+    },
+    "name": "medicines:delete",
+    "description": "Delete medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000031"
+    },
+    "name": "medicines:import",
+    "description": "Import medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000032"
+    },
+    "name": "medicines:export",
+    "description": "Export medicines",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000033"
+    },
+    "name": "emr:create",
+    "description": "Create new emr",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000034"
+    },
+    "name": "emr:read",
+    "description": "View emr",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000035"
+    },
+    "name": "emr:update",
+    "description": "Update emr",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000036"
+    },
+    "name": "emr:delete",
+    "description": "Delete emr",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000037"
+    },
+    "name": "emr:share",
+    "description": "Share emr",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000038"
+    },
+    "name": "prescriptions:create",
+    "description": "Create new prescriptions",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000039"
+    },
+    "name": "prescriptions:read",
+    "description": "View prescriptions",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003a"
+    },
+    "name": "prescriptions:update",
+    "description": "Update prescriptions",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003b"
+    },
+    "name": "prescriptions:delete",
+    "description": "Delete prescriptions",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003c"
+    },
+    "name": "prescriptions:print",
+    "description": "Print prescriptions",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003d"
+    },
+    "name": "lab:create",
+    "description": "Create new lab",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003e"
+    },
+    "name": "lab:read",
+    "description": "View lab",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000003f"
+    },
+    "name": "lab:update",
+    "description": "Update lab",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000040"
+    },
+    "name": "lab:delete",
+    "description": "Delete lab",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000041"
+    },
+    "name": "lab:results",
+    "description": "View results lab",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000042"
+    },
+    "name": "imaging:create",
+    "description": "Create new imaging",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000043"
+    },
+    "name": "imaging:read",
+    "description": "View imaging",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000044"
+    },
+    "name": "imaging:update",
+    "description": "Update imaging",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000045"
+    },
+    "name": "imaging:delete",
+    "description": "Delete imaging",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000046"
+    },
+    "name": "imaging-master:create",
+    "description": "Create new imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000047"
+    },
+    "name": "imaging-master:read",
+    "description": "View imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000048"
+    },
+    "name": "imaging-master:update",
+    "description": "Update imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000049"
+    },
+    "name": "imaging-master:delete",
+    "description": "Delete imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004a"
+    },
+    "name": "imaging-master:bodyparts",
+    "description": "Manage body parts imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004b"
+    },
+    "name": "imaging-master:categories",
+    "description": "Manage categories imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004c"
+    },
+    "name": "imaging-master:modalities",
+    "description": "Manage modalities imaging master",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004d"
+    },
+    "name": "services:create",
+    "description": "Create new services",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004e"
+    },
+    "name": "services:read",
+    "description": "View services",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000004f"
+    },
+    "name": "services:update",
+    "description": "Update services",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000050"
+    },
+    "name": "services:delete",
+    "description": "Delete services",
+    "category": "Medical",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000051"
+    },
+    "name": "finance:read",
+    "description": "View finance",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000052"
+    },
+    "name": "finance:create",
+    "description": "Create new finance",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000053"
+    },
+    "name": "finance:update",
+    "description": "Update finance",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000054"
+    },
+    "name": "finance:delete",
+    "description": "Delete finance",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000055"
+    },
+    "name": "finance:export",
+    "description": "Export finance",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000056"
+    },
+    "name": "invoices:create",
+    "description": "Create new invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000057"
+    },
+    "name": "invoices:read",
+    "description": "View invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000058"
+    },
+    "name": "invoices:update",
+    "description": "Update invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000059"
+    },
+    "name": "invoices:delete",
+    "description": "Delete invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005a"
+    },
+    "name": "invoices:print",
+    "description": "Print invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005b"
+    },
+    "name": "invoices:pay",
+    "description": "Process payment invoices",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005c"
+    },
+    "name": "payments:create",
+    "description": "Create new payments",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005d"
+    },
+    "name": "payments:read",
+    "description": "View payments",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005e"
+    },
+    "name": "payments:update",
+    "description": "Update payments",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000005f"
+    },
+    "name": "payments:refund",
+    "description": "Process refund payments",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000060"
+    },
+    "name": "billing:create",
+    "description": "Create new billing",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000061"
+    },
+    "name": "billing:read",
+    "description": "View billing",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000062"
+    },
+    "name": "billing:update",
+    "description": "Update billing",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000063"
+    },
+    "name": "billing:delete",
+    "description": "Delete billing",
+    "category": "Finance",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000064"
+    },
+    "name": "settings:read",
+    "description": "View settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000065"
+    },
+    "name": "settings:update",
+    "description": "Update settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000066"
+    },
+    "name": "settings:basic",
+    "description": "Edit basic info settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000067"
+    },
+    "name": "settings:logo",
+    "description": "Update logo settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000068"
+    },
+    "name": "settings:invoice",
+    "description": "Invoice config settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000069"
+    },
+    "name": "settings:backup",
+    "description": "Backup settings",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006a"
+    },
+    "name": "hospital:read",
+    "description": "View hospital",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006b"
+    },
+    "name": "hospital:update",
+    "description": "Update hospital",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006c"
+    },
+    "name": "hospital:delete",
+    "description": "Delete hospital",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006d"
+    },
+    "name": "roles:create",
+    "description": "Create new roles",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006e"
+    },
+    "name": "roles:read",
+    "description": "View roles",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000006f"
+    },
+    "name": "roles:update",
+    "description": "Update roles",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000070"
+    },
+    "name": "roles:delete",
+    "description": "Delete roles",
+    "category": "Settings",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000071"
+    },
+    "name": "inventory:create",
+    "description": "Create new inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000072"
+    },
+    "name": "inventory:read",
+    "description": "View inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000073"
+    },
+    "name": "inventory:update",
+    "description": "Update inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000074"
+    },
+    "name": "inventory:delete",
+    "description": "Delete inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000075"
+    },
+    "name": "inventory:adjust",
+    "description": "Adjust stock inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000076"
+    },
+    "name": "inventory:export",
+    "description": "Export inventory",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000077"
+    },
+    "name": "suppliers:create",
+    "description": "Create new suppliers",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000078"
+    },
+    "name": "suppliers:read",
+    "description": "View suppliers",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000079"
+    },
+    "name": "suppliers:update",
+    "description": "Update suppliers",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007a"
+    },
+    "name": "suppliers:delete",
+    "description": "Delete suppliers",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007b"
+    },
+    "name": "stock:read",
+    "description": "View stock",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007c"
+    },
+    "name": "stock:update",
+    "description": "Update stock",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007d"
+    },
+    "name": "stock:alert",
+    "description": "Stock alerts stock",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007e"
+    },
+    "name": "stock:report",
+    "description": "Generate report stock",
+    "category": "Inventory",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d00000000000000000007f"
+    },
+    "name": "reports:read",
+    "description": "View reports",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000080"
+    },
+    "name": "reports:create",
+    "description": "Create new reports",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000081"
+    },
+    "name": "reports:export",
+    "description": "Export reports",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000082"
+    },
+    "name": "reports:schedule",
+    "description": "Schedule reports",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000083"
+    },
+    "name": "analytics:read",
+    "description": "View analytics",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000084"
+    },
+    "name": "analytics:export",
+    "description": "Export analytics",
+    "category": "Reports",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000085"
+    },
+    "name": "auth:login",
+    "description": "User login auth",
+    "category": "Authentication",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000086"
+    },
+    "name": "auth:logout",
+    "description": "User logout auth",
+    "category": "Authentication",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000087"
+    },
+    "name": "auth:reset",
+    "description": "Reset password auth",
+    "category": "Authentication",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000088"
+    },
+    "name": "auth:verify",
+    "description": "Verify identity auth",
+    "category": "Authentication",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "65d000000000000000000089"
+    },
+    "name": "auth:manage",
+    "description": "Manage auth",
+    "category": "Authentication",
+    "usageCount": 0,
+    "createdAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "updatedAt": {
+      "$date": "2025-08-31T08:00:00.000Z"
+    },
+    "__v": 0
+  }
+]

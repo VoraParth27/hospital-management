@@ -1,0 +1,38 @@
+[
+  {
+    "_id": { "$oid": "65b200000000000000000001" },
+    "medicine":     { "$oid": "65b100000000000000000001" },
+    "medicineName": "Azithromycin 250mg",
+    "manufacturer": "KHANDELWAL",
+    "batchNo":      "BATCH-AZI-001",
+    "stock":        150,
+    "unit":         "tablets",
+    "expiryDate":   { "$date": "2026-12-31T00:00:00.000Z" },
+    "purchasePrice": 80,
+    "sellingPrice":  120,
+    "status":       "active",
+    "supplier":     "MedSupply Co.",
+    "location":     "Shelf A1",
+    "createdAt": { "$date": "2025-01-10T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-10T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65b200000000000000000002" },
+    "medicine":     { "$oid": "65b100000000000000000002" },
+    "medicineName": "Paracetamol 500mg",
+    "manufacturer": "KHANDELWAL",
+    "batchNo":      "BATCH-PAR-002",
+    "stock":        500,
+    "unit":         "tablets",
+    "expiryDate":   { "$date": "2027-06-30T00:00:00.000Z" },
+    "purchasePrice": 5,
+    "sellingPrice":  10,
+    "status":       "active",
+    "supplier":     "PharmaCo Ltd.",
+    "location":     "Shelf B2",
+    "createdAt": { "$date": "2025-01-11T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-11T08:00:00.000Z" },
+    "__v": 0
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "_id": { "$oid": "65a400000000000000000001" },
+    "name": "Anita Mehta",
+    "role": "Heart Patient",
+    "rating": 5,
+    "review": "The cardiology team at KrushnamCare is truly exceptional. Dr. Sarah Johnson diagnosed my condition quickly and the treatment plan was absolutely perfect. I am back to living a full healthy life! The staff was kind and the facility was world-class.",
+    "image": "",
+    "isApproved": true,
+    "userId": { "$oid": "65a100000000000000000007" },
+    "createdAt": { "$date": "2025-01-10T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-10T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000002" },
+    "name": "Rajesh Kumar",
+    "role": "Orthopedics Patient",
+    "rating": 5,
+    "review": "After my knee replacement surgery by Dr. James Wilson I was walking without pain for the first time in years. The entire team from doctors to nurses made me feel genuinely cared for at every step of my recovery journey.",
+    "image": "",
+    "isApproved": true,
+    "createdAt": { "$date": "2025-01-12T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-12T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000003" },
+    "name": "Priya Nair",
+    "role": "Mother of Patient",
+    "rating": 5,
+    "review": "The pediatrics department at KrushnamCare is absolutely amazing. Dr. Priya Sharma made my daughter feel so comfortable and safe during every visit. The staff is incredibly kind and professional. I highly recommend KrushnamCare to every parent!",
+    "image": "",
+    "isApproved": true,
+    "createdAt": { "$date": "2025-01-14T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-14T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000004" },
+    "name": "Suresh Patel",
+    "role": "Diabetes Patient",
+    "rating": 4,
+    "review": "Managing diabetes is a lifelong journey and KrushnamCare has been with me every step of the way. The personalized treatment plan actually works. My sugar levels are under control and I feel healthier than I have in years. Truly grateful.",
+    "image": "",
+    "isApproved": true,
+    "createdAt": { "$date": "2025-01-16T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-16T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000005" },
+    "name": "Kavita Desai",
+    "role": "Neurology Patient",
+    "rating": 5,
+    "review": "Dr. Michael Chen's expertise in neurology is unmatched. He clearly explained my condition and the treatment options available. The follow-up care was excellent. KrushnamCare truly puts patients first in everything they do.",
+    "image": "",
+    "isApproved": true,
+    "createdAt": { "$date": "2025-01-18T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-18T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000006" },
+    "name": "Mohan Reddy",
+    "role": "General Medicine Patient",
+    "rating": 4,
+    "review": "I have been coming to KrushnamCare for my annual health check-ups for the past 3 years. The facility is clean the staff is professional and the doctors take time to listen. Booking appointments online is very convenient. Highly recommended!",
+    "image": "",
+    "isApproved": true,
+    "createdAt": { "$date": "2025-01-20T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-20T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a400000000000000000007" },
+    "name": "Sneha Patel",
+    "role": "Patient",
+    "rating": 5,
+    "review": "Outstanding experience from start to finish. The online appointment booking system is seamless the waiting time is minimal and the doctors are incredibly knowledgeable. KrushnamCare has set a new standard for healthcare in the region.",
+    "image": "",
+    "isApproved": false,
+    "userId": { "$oid": "65a100000000000000000008" },
+    "createdAt": { "$date": "2025-01-22T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-22T08:00:00.000Z" },
+    "__v": 0
+  }
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "_id": { "$oid": "65a300000000000000000001" },
+    "title": "Cardiology",
+    "description": "Advanced heart care with state-of-the-art diagnostic and treatment facilities for all cardiac conditions including coronary artery disease, arrhythmias, and heart failure.",
+    "icon": "heart",
+    "features": ["ECG & Echocardiography","Angioplasty & Stenting","Heart Surgery","Cardiac Rehabilitation","Pacemaker Implants","Holter Monitoring"],
+    "isActive": true,
+    "order": 1,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000002" },
+    "title": "Neurology",
+    "description": "Expert neurological care covering brain, spine, and nervous system disorders with cutting-edge technology and evidence-based treatment protocols.",
+    "icon": "brain",
+    "features": ["MRI & CT Scanning","Epilepsy Treatment","Stroke Management","Memory Disorders","Parkinson's Disease","Headache Clinic"],
+    "isActive": true,
+    "order": 2,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000003" },
+    "title": "General Medicine",
+    "description": "Comprehensive primary care for adults covering all routine health concerns with personalized treatment plans and preventive healthcare guidance.",
+    "icon": "stethoscope",
+    "features": ["Annual Health Check-ups","Chronic Disease Management","Vaccinations & Immunizations","Health Screenings","Diabetes Management","Hypertension Care"],
+    "isActive": true,
+    "order": 3,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000004" },
+    "title": "Pediatrics",
+    "description": "Specialized care for children from newborns to teenagers with a compassionate child-friendly approach and state-of-the-art pediatric facilities.",
+    "icon": "baby",
+    "features": ["Newborn & Neonatal Care","Child Vaccinations","Growth & Development Monitoring","Pediatric Surgery","Adolescent Medicine","Nutritional Guidance"],
+    "isActive": true,
+    "order": 4,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000005" },
+    "title": "Orthopedics",
+    "description": "Expert treatment for bones, joints, muscles, and sports injuries with advanced surgical techniques and comprehensive rehabilitation programs.",
+    "icon": "bone",
+    "features": ["Joint Replacement Surgery","Sports Medicine","Fracture Care","Spine Surgery","Arthroscopy","Physiotherapy"],
+    "isActive": true,
+    "order": 5,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000006" },
+    "title": "Ophthalmology",
+    "description": "Complete eye care from routine checkups to advanced surgical procedures helping patients achieve and maintain the best possible vision at every age.",
+    "icon": "eye",
+    "features": ["LASIK & Laser Surgery","Cataract Treatment","Glaucoma Care","Retinal Disorders","Diabetic Eye Care","Pediatric Ophthalmology"],
+    "isActive": true,
+    "order": 6,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000007" },
+    "title": "Dermatology",
+    "description": "Advanced skin care treatments for all dermatological conditions combining medical expertise with the latest cosmetic and therapeutic approaches.",
+    "icon": "smile",
+    "features": ["Skin Cancer Screening","Acne Treatment","Cosmetic Procedures","Eczema & Psoriasis","Hair Loss Treatment","Anti-Aging Therapies"],
+    "isActive": true,
+    "order": 7,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a300000000000000000008" },
+    "title": "Gynecology",
+    "description": "Comprehensive women's health services from adolescence through menopause offering expert care with compassion privacy and the latest medical technology.",
+    "icon": "activity",
+    "features": ["Prenatal & Antenatal Care","Gynecological Surgery","Fertility Treatment","Cancer Screening","Menopause Management","Laparoscopic Surgery"],
+    "isActive": true,
+    "order": 8,
+    "createdAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "updatedAt": { "$date": "2025-01-01T08:00:00.000Z" },
+    "__v": 0
+  }
+]

@@ -1,0 +1,55 @@
+[
+  {
+    "_id": { "$oid": "65a600000000000000000001" },
+    "name":    "Arjun Shah",
+    "email":   "arjun.shah@example.com",
+    "phone":   "+91 98765 11111",
+    "subject": "Appointment Query",
+    "message": "Hello I would like to know more about the cardiology consultation process and whether I need a referral to book an appointment with a specialist.",
+    "isRead":    true,
+    "isReplied": false,
+    "createdAt": { "$date": "2025-02-01T10:30:00.000Z" },
+    "updatedAt": { "$date": "2025-02-01T10:30:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a600000000000000000002" },
+    "name":    "Deepa Nair",
+    "email":   "deepa.nair@example.com",
+    "phone":   "+91 87654 22222",
+    "subject": "Insurance Coverage",
+    "message": "Does KrushnamCare accept health insurance? I have a policy from Star Health Insurance. Please let me know which plans are accepted at your facility.",
+    "isRead":    true,
+    "isReplied": true,
+    "reply":     "Yes we accept Star Health Insurance. Please bring your policy card on your appointment day.",
+    "createdAt": { "$date": "2025-02-05T14:00:00.000Z" },
+    "updatedAt": { "$date": "2025-02-06T09:00:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a600000000000000000003" },
+    "name":    "Vikram Mehta",
+    "email":   "vikram.mehta@example.com",
+    "phone":   "+91 76543 33333",
+    "subject": "Emergency Services",
+    "message": "What emergency services do you provide? Is the emergency department open 24 hours? Also do you have an ambulance service?",
+    "isRead":    false,
+    "isReplied": false,
+    "createdAt": { "$date": "2025-02-10T18:45:00.000Z" },
+    "updatedAt": { "$date": "2025-02-10T18:45:00.000Z" },
+    "__v": 0
+  },
+  {
+    "_id": { "$oid": "65a600000000000000000004" },
+    "name":    "Rekha Joshi",
+    "email":   "rekha.joshi@example.com",
+    "phone":   "",
+    "subject": "Second Opinion",
+    "message": "I was diagnosed with a heart condition at another hospital and would like a second opinion from your cardiologist. What is the process for this?",
+    "isRead":    false,
+    "isReplied": false,
+    "createdAt": { "$date": "2025-02-14T11:20:00.000Z" },
+    "updatedAt": { "$date": "2025-02-14T11:20:00.000Z" },
+    "__v": 0
+  }
+]
