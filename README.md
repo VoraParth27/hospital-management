@@ -1,4 +1,4 @@
-# 🏥 AvdCare – Hospital Management System
+# 🏥 Hospital Management System
 
 A modern, full-stack Hospital Management System built using the **MERN Stack and Firebase**. AvdCare is designed to simplify hospital operations by providing dedicated dashboards for administrators, doctors, receptionists, and patients.
 
